@@ -1,3 +1,3 @@
 # Doctor persona
 
-Not started. Reuse the tokens and components in `../caregiver/DESIGN_GUIDELINES.md`.
+V4. Open `index.html`. Uses the rules in `../caregiver/DESIGN_GUIDELINES.md`.
